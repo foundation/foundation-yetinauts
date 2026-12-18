@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The Foundation project continues as [Yeti](https://github.com/foundation/yeti), [Inky](https://github.com/foundation/inky) and [Proton](https://github.com/foundation/proton).
+
 # Yetinauts
 
 This is to become a set of yetinaut guidelines, insider info, etc.
@@ -15,7 +17,7 @@ As a start, please put your information about who you are, what languages and pr
 * <a href='members/marius-olbertz.md'>Marius Olbertz</a>
 * <a href='members/abdullah-salem.md'>Abdullah Salem</a>
 * <a href='members/corey-snyder.md'>Corey Snyder</a>
-* <a href='members/jens-koehler.md'>Jens Köhler</a>
+* <a href='members/jens-koehler.md'>Jens KÃ¶hler</a>
 * <a href='members/nicolas-coden.md'>Nicolas Coden</a> (CSS, Sass guidelines)
 
 ## Process Info
